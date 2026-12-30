@@ -1,8 +1,8 @@
-\# Kafka Basics
+# Kafka Basics
 
 
 
-\## 1. What is Apache Kafka?
+## 1. What is Apache Kafka?
 
 
 
@@ -14,7 +14,7 @@ It enables asynchronous communication between services and supports high-through
 
 
 
-\## 2. Core Components
+## 2. Core Components
 
 
 
@@ -34,7 +34,7 @@ It enables asynchronous communication between services and supports high-through
 
 
 
-\## 3. Important Concepts
+## 3. Important Concepts
 
 
 
